@@ -1,4 +1,4 @@
-# EcoSphere (working name)
+# EcoSphere 
 An educational and student lifestyle platform. Status: early prototype (AI tutor chat only).
 
 ## Run it (two terminals)
