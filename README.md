@@ -2,7 +2,7 @@
 An educational and student lifestyle platform. Status: early prototype (AI tutor chat only).
 
 ## Run it (two terminals)
-    cd backend && npm install && cp .env.example .env   # add your Gemini key
+    cd backend && npm install && cp .env.example .env   # add Gemini key
     npm run dev
 
     cd frontend && npm install && npm run dev           # http://localhost:5173
